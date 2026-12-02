@@ -1,0 +1,151 @@
+﻿Pattern,Ratio,Model,Class_ID,Class_Name,Training_Group,Test_Support,Recall
+A,1:1,OvR,0,T-shirt/top,Balanced,1000,0.805
+A,1:1,OvR,1,Trouser,Balanced,1000,0.955
+A,1:1,OvR,2,Pullover,Balanced,1000,0.737
+A,1:1,OvR,3,Dress,Balanced,1000,0.863
+A,1:1,OvR,4,Coat,Balanced,1000,0.757
+A,1:1,OvR,5,Sandal,Balanced,1000,0.918
+A,1:1,OvR,6,Shirt,Balanced,1000,0.532
+A,1:1,OvR,7,Sneaker,Balanced,1000,0.934
+A,1:1,OvR,8,Bag,Balanced,1000,0.945
+A,1:1,OvR,9,Ankle boot,Balanced,1000,0.94
+A,1:1,OvO,0,T-shirt/top,Balanced,1000,0.796
+A,1:1,OvO,1,Trouser,Balanced,1000,0.954
+A,1:1,OvO,2,Pullover,Balanced,1000,0.716
+A,1:1,OvO,3,Dress,Balanced,1000,0.805
+A,1:1,OvO,4,Coat,Balanced,1000,0.757
+A,1:1,OvO,5,Sandal,Balanced,1000,0.924
+A,1:1,OvO,6,Shirt,Balanced,1000,0.557
+A,1:1,OvO,7,Sneaker,Balanced,1000,0.919
+A,1:1,OvO,8,Bag,Balanced,1000,0.929
+A,1:1,OvO,9,Ankle boot,Balanced,1000,0.944
+A,1:1,Softmax,0,T-shirt/top,Balanced,1000,0.794
+A,1:1,Softmax,1,Trouser,Balanced,1000,0.953
+A,1:1,Softmax,2,Pullover,Balanced,1000,0.732
+A,1:1,Softmax,3,Dress,Balanced,1000,0.841
+A,1:1,Softmax,4,Coat,Balanced,1000,0.749
+A,1:1,Softmax,5,Sandal,Balanced,1000,0.914
+A,1:1,Softmax,6,Shirt,Balanced,1000,0.553
+A,1:1,Softmax,7,Sneaker,Balanced,1000,0.933
+A,1:1,Softmax,8,Bag,Balanced,1000,0.913
+A,1:1,Softmax,9,Ankle boot,Balanced,1000,0.935
+A,5:1,OvR,0,T-shirt/top,Majority,1000,0.88
+A,5:1,OvR,1,Trouser,Majority,1000,0.957
+A,5:1,OvR,2,Pullover,Majority,1000,0.788
+A,5:1,OvR,3,Dress,Majority,1000,0.868
+A,5:1,OvR,4,Coat,Majority,1000,0.811
+A,5:1,OvR,5,Sandal,Minority,1000,0.868
+A,5:1,OvR,6,Shirt,Minority,1000,0.205
+A,5:1,OvR,7,Sneaker,Minority,1000,0.92
+A,5:1,OvR,8,Bag,Minority,1000,0.861
+A,5:1,OvR,9,Ankle boot,Minority,1000,0.928
+A,5:1,OvO,0,T-shirt/top,Majority,1000,0.867
+A,5:1,OvO,1,Trouser,Majority,1000,0.958
+A,5:1,OvO,2,Pullover,Majority,1000,0.75
+A,5:1,OvO,3,Dress,Majority,1000,0.84
+A,5:1,OvO,4,Coat,Majority,1000,0.804
+A,5:1,OvO,5,Sandal,Minority,1000,0.9
+A,5:1,OvO,6,Shirt,Minority,1000,0.299
+A,5:1,OvO,7,Sneaker,Minority,1000,0.915
+A,5:1,OvO,8,Bag,Minority,1000,0.903
+A,5:1,OvO,9,Ankle boot,Minority,1000,0.922
+A,5:1,Softmax,0,T-shirt/top,Majority,1000,0.854
+A,5:1,Softmax,1,Trouser,Majority,1000,0.954
+A,5:1,Softmax,2,Pullover,Majority,1000,0.762
+A,5:1,Softmax,3,Dress,Majority,1000,0.842
+A,5:1,Softmax,4,Coat,Majority,1000,0.799
+A,5:1,Softmax,5,Sandal,Minority,1000,0.864
+A,5:1,Softmax,6,Shirt,Minority,1000,0.295
+A,5:1,Softmax,7,Sneaker,Minority,1000,0.92
+A,5:1,Softmax,8,Bag,Minority,1000,0.867
+A,5:1,Softmax,9,Ankle boot,Minority,1000,0.92
+A,10:1,OvR,0,T-shirt/top,Majority,1000,0.885
+A,10:1,OvR,1,Trouser,Majority,1000,0.956
+A,10:1,OvR,2,Pullover,Majority,1000,0.791
+A,10:1,OvR,3,Dress,Majority,1000,0.865
+A,10:1,OvR,4,Coat,Majority,1000,0.815
+A,10:1,OvR,5,Sandal,Minority,1000,0.843
+A,10:1,OvR,6,Shirt,Minority,1000,0.122
+A,10:1,OvR,7,Sneaker,Minority,1000,0.902
+A,10:1,OvR,8,Bag,Minority,1000,0.832
+A,10:1,OvR,9,Ankle boot,Minority,1000,0.914
+A,10:1,OvO,0,T-shirt/top,Majority,1000,0.857
+A,10:1,OvO,1,Trouser,Majority,1000,0.956
+A,10:1,OvO,2,Pullover,Majority,1000,0.749
+A,10:1,OvO,3,Dress,Majority,1000,0.828
+A,10:1,OvO,4,Coat,Majority,1000,0.793
+A,10:1,OvO,5,Sandal,Minority,1000,0.889
+A,10:1,OvO,6,Shirt,Minority,1000,0.286
+A,10:1,OvO,7,Sneaker,Minority,1000,0.891
+A,10:1,OvO,8,Bag,Minority,1000,0.88
+A,10:1,OvO,9,Ankle boot,Minority,1000,0.93
+A,10:1,Softmax,0,T-shirt/top,Majority,1000,0.863
+A,10:1,Softmax,1,Trouser,Majority,1000,0.955
+A,10:1,Softmax,2,Pullover,Majority,1000,0.78
+A,10:1,Softmax,3,Dress,Majority,1000,0.846
+A,10:1,Softmax,4,Coat,Majority,1000,0.806
+A,10:1,Softmax,5,Sandal,Minority,1000,0.859
+A,10:1,Softmax,6,Shirt,Minority,1000,0.214
+A,10:1,Softmax,7,Sneaker,Minority,1000,0.898
+A,10:1,Softmax,8,Bag,Minority,1000,0.839
+A,10:1,Softmax,9,Ankle boot,Minority,1000,0.917
+B,5:1,OvR,0,T-shirt/top,Majority,1000,0.916
+B,5:1,OvR,1,Trouser,Minority,1000,0.943
+B,5:1,OvR,2,Pullover,Minority,1000,0.682
+B,5:1,OvR,3,Dress,Minority,1000,0.751
+B,5:1,OvR,4,Coat,Minority,1000,0.676
+B,5:1,OvR,5,Sandal,Minority,1000,0.845
+B,5:1,OvR,6,Shirt,Minority,1000,0.386
+B,5:1,OvR,7,Sneaker,Minority,1000,0.896
+B,5:1,OvR,8,Bag,Minority,1000,0.856
+B,5:1,OvR,9,Ankle boot,Minority,1000,0.916
+B,5:1,OvO,0,T-shirt/top,Majority,1000,0.892
+B,5:1,OvO,1,Trouser,Minority,1000,0.952
+B,5:1,OvO,2,Pullover,Minority,1000,0.604
+B,5:1,OvO,3,Dress,Minority,1000,0.744
+B,5:1,OvO,4,Coat,Minority,1000,0.662
+B,5:1,OvO,5,Sandal,Minority,1000,0.895
+B,5:1,OvO,6,Shirt,Minority,1000,0.435
+B,5:1,OvO,7,Sneaker,Minority,1000,0.915
+B,5:1,OvO,8,Bag,Minority,1000,0.898
+B,5:1,OvO,9,Ankle boot,Minority,1000,0.924
+B,5:1,Softmax,0,T-shirt/top,Majority,1000,0.87
+B,5:1,Softmax,1,Trouser,Minority,1000,0.943
+B,5:1,Softmax,2,Pullover,Minority,1000,0.645
+B,5:1,Softmax,3,Dress,Minority,1000,0.715
+B,5:1,Softmax,4,Coat,Minority,1000,0.644
+B,5:1,Softmax,5,Sandal,Minority,1000,0.851
+B,5:1,Softmax,6,Shirt,Minority,1000,0.4
+B,5:1,Softmax,7,Sneaker,Minority,1000,0.917
+B,5:1,Softmax,8,Bag,Minority,1000,0.872
+B,5:1,Softmax,9,Ankle boot,Minority,1000,0.92
+B,10:1,OvR,0,T-shirt/top,Majority,1000,0.942
+B,10:1,OvR,1,Trouser,Minority,1000,0.935
+B,10:1,OvR,2,Pullover,Minority,1000,0.616
+B,10:1,OvR,3,Dress,Minority,1000,0.646
+B,10:1,OvR,4,Coat,Minority,1000,0.595
+B,10:1,OvR,5,Sandal,Minority,1000,0.818
+B,10:1,OvR,6,Shirt,Minority,1000,0.336
+B,10:1,OvR,7,Sneaker,Minority,1000,0.886
+B,10:1,OvR,8,Bag,Minority,1000,0.833
+B,10:1,OvR,9,Ankle boot,Minority,1000,0.916
+B,10:1,OvO,0,T-shirt/top,Majority,1000,0.91
+B,10:1,OvO,1,Trouser,Minority,1000,0.944
+B,10:1,OvO,2,Pullover,Minority,1000,0.633
+B,10:1,OvO,3,Dress,Minority,1000,0.701
+B,10:1,OvO,4,Coat,Minority,1000,0.657
+B,10:1,OvO,5,Sandal,Minority,1000,0.889
+B,10:1,OvO,6,Shirt,Minority,1000,0.394
+B,10:1,OvO,7,Sneaker,Minority,1000,0.891
+B,10:1,OvO,8,Bag,Minority,1000,0.88
+B,10:1,OvO,9,Ankle boot,Minority,1000,0.93
+B,10:1,Softmax,0,T-shirt/top,Majority,1000,0.883
+B,10:1,Softmax,1,Trouser,Minority,1000,0.946
+B,10:1,Softmax,2,Pullover,Minority,1000,0.575
+B,10:1,Softmax,3,Dress,Minority,1000,0.662
+B,10:1,Softmax,4,Coat,Minority,1000,0.593
+B,10:1,Softmax,5,Sandal,Minority,1000,0.837
+B,10:1,Softmax,6,Shirt,Minority,1000,0.362
+B,10:1,Softmax,7,Sneaker,Minority,1000,0.894
+B,10:1,Softmax,8,Bag,Minority,1000,0.828
+B,10:1,Softmax,9,Ankle boot,Minority,1000,0.917
