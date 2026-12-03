@@ -1,0 +1,4 @@
+split,total,benign,malignant
+all,569,357,212
+train_val,455,285,170
+test,114,72,42

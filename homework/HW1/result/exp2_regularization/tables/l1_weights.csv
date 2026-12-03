@@ -1,0 +1,31 @@
+feature,weight
+mean radius,0.0
+mean texture,0.0
+mean perimeter,0.0
+mean area,0.0
+mean smoothness,0.0
+mean compactness,0.0
+mean concavity,0.0
+mean concave points,1.83646460817646
+mean symmetry,0.0
+mean fractal dimension,0.0
+radius error,2.6367522267708847
+texture error,-0.6729582169228373
+perimeter error,0.0
+area error,0.0
+smoothness error,0.3287485802210949
+compactness error,-1.0332158110752447
+concavity error,0.0
+concave points error,0.23064780521725445
+symmetry error,0.0
+fractal dimension error,-0.27541554789485656
+worst radius,1.6603129845001796
+worst texture,2.0577439299935256
+worst perimeter,0.42145409090046043
+worst area,1.5321253860656976
+worst smoothness,0.23235720846539426
+worst compactness,0.0
+worst concavity,1.105468550843239
+worst concave points,0.3345278240507713
+worst symmetry,0.6448039859923244
+worst fractal dimension,0.0
